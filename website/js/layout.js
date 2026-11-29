@@ -1,17 +1,21 @@
 (function () {
+  const layoutScriptUrl = document.currentScript ? document.currentScript.src : document.baseURI;
   const pathname = window.location.pathname.replace(/\/+$/, '');
   let currentPage = pathname.split('/').pop() || 'index.html';
   if (!currentPage.includes('.')) currentPage = 'index.html';
 
   const navItems = [
     { href: 'index.html', label: 'Beranda' },
-    { href: 'program.html', label: 'Program Rawatan' },
-    { href: 'keluarga.html', label: 'Untuk Keluarga' },
-    { href: 'adiksi.html', label: 'Apa Itu Adiksi?' },
+    { href: 'program.html', label: 'Program' },
+    { href: 'keluarga.html', label: 'Keluarga' },
     { href: 'edukasi.html', label: 'Edukasi' },
-    { href: 'pelatihan.html', label: 'Pelatihan' },
-    { href: 'lowongan.html', label: 'Lowongan' },
-    { href: 'tentang.html', label: 'Tentang' },
+    { href: 'pelatihan.html', label: 'Pelatihan' }
+  ];
+
+  const moreItems = [
+    { href: 'adiksi.html', label: 'Memahami Adiksi' },
+    { href: 'lowongan.html', label: 'Lowongan Kerja' },
+    { href: 'tentang.html', label: 'Tentang Yayasan' },
     { href: 'galeri.html', label: 'Galeri' }
   ];
 
@@ -31,41 +35,35 @@
     if (!mount) return;
 
     const desktopLinks = navItems.map(navLink).join('');
-    const mobileLinks = navItems.map(function (item) {
+    const moreLinks = moreItems.map(navLink).join('');
+    const mobileLinks = navItems.concat(moreItems).map(function (item) {
       return '<a href="' + item.href + '"' + activeAttribute(item.href) + '>' + item.label + '</a>';
     }).join('');
+    const moreIsActive = moreItems.some(function (item) { return currentPage === item.href; });
 
     mount.innerHTML = [
       '<a class="skip-link" href="#main-content">Lewati ke konten utama</a>',
-      '<div class="site-topbar">',
-        '<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-x-5 gap-y-1">',
-          '<span>Ruang aman untuk memulai pemulihan — tanpa penghakiman.</span>',
-          '<div class="flex items-center gap-3 sm:gap-5">',
-            '<a href="mailto:info@yayasankasihmulia.org">info@yayasankasihmulia.org</a>',
-            '<a href="' + whatsappUrl + '" target="_blank" rel="noopener noreferrer">WhatsApp Admisi ↗</a>',
-          '</div>',
-        '</div>',
-      '</div>',
       '<div class="site-header-main">',
-        '<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">',
+        '<div class="site-header-container max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">',
           '<div class="site-header-inner">',
             '<a href="index.html" class="site-brand" aria-label="Yayasan Kasih Mulia, Beranda">',
               '<img class="site-brand-logo" src="https://www.yayasankasihmulia.org/wp-content/uploads/2023/03/logoykm.png" alt="Logo Yayasan Kasih Mulia" width="180" height="64" decoding="async" />',
             '</a>',
-            '<nav class="site-nav-desktop" aria-label="Navigasi utama">' + desktopLinks + '</nav>',
-            '<div class="site-header-actions">',
-              '<a href="konsultasi.html">Konsultasi</a>',
-            '</div>',
+            '<nav class="site-nav-desktop" aria-label="Navigasi utama">',
+              desktopLinks,
+              '<details class="site-nav-more"' + (moreIsActive ? ' open' : '') + '>',
+                '<summary class="site-nav-link' + (moreIsActive ? ' is-active' : '') + '">Lainnya <span aria-hidden="true">⌄</span></summary>',
+                '<div class="site-nav-more-menu">' + moreLinks + '</div>',
+              '</details>',
+            '</nav>',
+            '<div class="site-header-actions"><a href="konsultasi.html">Konsultasi <span aria-hidden="true">↗</span></a></div>',
             '<button id="mobile-menu-btn" class="site-mobile-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Buka menu navigasi">',
               '<svg id="menu-icon" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>',
             '</button>',
           '</div>',
-        '</div>',
-        '<div id="mobile-menu" hidden>',
-          '<nav class="max-w-7xl mx-auto" aria-label="Navigasi mobile">' + mobileLinks + '</nav>',
-          '<div class="mobile-menu-actions max-w-7xl mx-auto">',
-            '<a href="konsultasi.html" class="btn-teal">Konsultasi</a>',
-            '<a href="donasi.html" class="btn-primary-cta">Donasi</a>',
+          '<div id="mobile-menu" hidden>',
+            '<nav class="mobile-menu-links" aria-label="Navigasi mobile">' + mobileLinks + '</nav>',
+            '<div class="mobile-menu-actions"><a href="konsultasi.html" class="btn-teal">Konsultasi</a><a href="donasi.html" class="btn-primary-cta">Donasi</a></div>',
           '</div>',
         '</div>',
       '</div>'
@@ -74,6 +72,7 @@
     const menuBtn = document.getElementById('mobile-menu-btn');
     const mobileMenu = document.getElementById('mobile-menu');
     const menuIcon = document.getElementById('menu-icon');
+    const moreDropdown = mount.querySelector('.site-nav-more');
 
     function closeMenu(returnFocus) {
       if (!menuBtn || !mobileMenu) return;
@@ -86,8 +85,7 @@
 
     if (menuBtn && mobileMenu) {
       menuBtn.addEventListener('click', function () {
-        const isOpen = menuBtn.getAttribute('aria-expanded') === 'true';
-        if (isOpen) {
+        if (menuBtn.getAttribute('aria-expanded') === 'true') {
           closeMenu(false);
           return;
         }
@@ -95,24 +93,19 @@
         menuBtn.setAttribute('aria-expanded', 'true');
         menuBtn.setAttribute('aria-label', 'Tutup menu navigasi');
         if (menuIcon) menuIcon.innerHTML = '<path d="m6 6 12 12M18 6 6 18"/>';
-        const firstLink = mobileMenu.querySelector('nav a');
-        if (firstLink) firstLink.focus({ preventScroll: true });
       });
-
       mobileMenu.querySelectorAll('a').forEach(function (link) {
         link.addEventListener('click', function () { closeMenu(false); });
       });
-
       document.addEventListener('click', function (event) {
         if (menuBtn.getAttribute('aria-expanded') === 'true' &&
-            !mobileMenu.contains(event.target) && !menuBtn.contains(event.target)) {
-          closeMenu(false);
-        }
+            !mobileMenu.contains(event.target) && !menuBtn.contains(event.target)) closeMenu(false);
+        if (moreDropdown && !moreDropdown.contains(event.target)) moreDropdown.open = false;
       });
-
       document.addEventListener('keydown', function (event) {
-        if (event.key === 'Escape' && menuBtn.getAttribute('aria-expanded') === 'true') {
-          closeMenu(true);
+        if (event.key === 'Escape') {
+          if (menuBtn.getAttribute('aria-expanded') === 'true') closeMenu(true);
+          if (moreDropdown) moreDropdown.open = false;
         }
       });
     }
@@ -290,5 +283,8 @@
     initAccordions();
     initImageLightbox();
     initFloatingWhatsapp();
+    import(new URL('site-motion.js', layoutScriptUrl).href).catch(function (error) {
+      console.warn('YKM motion enhancements could not be loaded:', error);
+    });
   });
 })();
