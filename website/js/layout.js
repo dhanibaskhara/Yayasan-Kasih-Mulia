@@ -6,16 +6,13 @@
 
   const navItems = [
     { href: 'index.html', label: 'Beranda' },
-    { href: 'program.html', label: 'Program' },
-    { href: 'keluarga.html', label: 'Keluarga' },
+    { href: 'program.html', label: 'Program Rawatan' },
+    { href: 'keluarga.html', label: 'Untuk Keluarga' },
+    { href: 'adiksi.html', label: 'Apa Itu Adiksi?' },
     { href: 'edukasi.html', label: 'Edukasi' },
-    { href: 'pelatihan.html', label: 'Pelatihan' }
-  ];
-
-  const moreItems = [
-    { href: 'adiksi.html', label: 'Memahami Adiksi' },
-    { href: 'lowongan.html', label: 'Lowongan Kerja' },
-    { href: 'tentang.html', label: 'Tentang Yayasan' },
+    { href: 'pelatihan.html', label: 'Pelatihan' },
+    { href: 'lowongan.html', label: 'Lowongan' },
+    { href: 'tentang.html', label: 'Tentang' },
     { href: 'galeri.html', label: 'Galeri' }
   ];
 
