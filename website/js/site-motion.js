@@ -29,7 +29,7 @@ function initMotionCards() {
       inView(card, (element) => {
         animate(element, { opacity: [0, 1], y: [22, 0] }, { duration: 0.68, easing: [0.22, 0.8, 0.25, 1] });
         return () => {};
-      }, { amount: 0.12, once: true });
+      }, { amount: 0.12 });
       if (canHover) {
         const enter = () => animate(card, { y: -5, scale: 1.012 }, { duration: 0.22, easing: "ease-out" });
         const leave = () => animate(card, { y: 0, scale: 1 }, { duration: 0.28, easing: "ease-out" });

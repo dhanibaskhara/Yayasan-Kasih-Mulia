@@ -592,6 +592,7 @@ button:disabled, input:disabled, select:disabled, textarea:disabled {
 #site-header { position:sticky; top:0; z-index:100; height:auto; padding:12px 0 0; pointer-events:none; }
 #site-header .site-header-main { position:relative; top:auto; border:0; background:transparent; box-shadow:none; backdrop-filter:none; -webkit-backdrop-filter:none; pointer-events:auto; }
 #site-header .site-header-container { position:relative; max-width:1360px; }
+#site-header .skip-link { pointer-events:auto; }
 #site-header .site-header-inner { display:flex; align-items:center; justify-content:space-between; gap:1rem; min-height:70px; padding:9px 12px 9px 20px; border:1px solid rgba(23,72,63,.10); border-radius:999px; background:rgba(255,255,255,.92); box-shadow:0 12px 36px rgba(16,58,51,.10),0 2px 8px rgba(16,58,51,.035); backdrop-filter:blur(18px); -webkit-backdrop-filter:blur(18px); pointer-events:auto; }
 #site-header .site-brand { flex:0 0 auto; }
 #site-header .site-brand-logo { display:block; width:clamp(132px,14vw,176px); max-height:52px; object-fit:contain; object-position:left center; }
@@ -657,7 +658,7 @@ button:disabled, input:disabled, select:disabled, textarea:disabled {
 .home-trust-item h2 { margin:0 0 .35rem; color:var(--ykm-forest-deep); font-size:.98rem; font-weight:750; letter-spacing:-.025em; }
 .home-trust-item p { margin:0; color:var(--ykm-muted); font-size:.78rem; line-height:1.6; }
 .page-home main>section:not(.home-hero):not(.home-trust-band) { scroll-margin-top:7rem; }
-.page-home main>section { padding-top:clamp(3.5rem,6vw,5.5rem); padding-bottom:clamp(3.5rem,6vw,5.5rem); }
+.page-home main>section:not(.home-hero):not(.home-trust-band) { padding-top:clamp(3.5rem,6vw,5.5rem); padding-bottom:clamp(3.5rem,6vw,5.5rem); }
 .page-home main>section.bg-white { background:#fff; }
 .page-home main section h2 { letter-spacing:-.045em; }
 .page-home .home-card,.page-home .home-step-card { border-radius:22px; box-shadow:0 8px 26px rgba(16,58,51,.045); transition:border-color .24s ease,box-shadow .24s ease; }
