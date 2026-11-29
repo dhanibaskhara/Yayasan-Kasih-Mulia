@@ -1,42 +1,39 @@
-# HTML Prototype — Yayasan Kasih Mulia
+# Website Yayasan Kasih Mulia – Kedhaton Parahita
 
-Delapan halaman HTML yang diberikan untuk pengembangan website:
+Website statis multi-halaman. Source berada di folder ini dan di-deploy ke GitHub Pages melalui GitHub Actions.
 
+## Halaman
 - `index.html` — Beranda
-- `tentang.html` — Tentang Kami & Transparansi
+- `tentang.html` — Tentang Yayasan & Transparansi
 - `program.html` — Program Rawatan
 - `keluarga.html` — Informasi untuk Keluarga
-- `edukasi.html` — Edukasi Adiksi
-- `adiksi.html` — Apa Itu Adiksi?
-- `galeri.html` — Galeri Kegiatan dengan lightbox
+- `adiksi.html` — Memahami Adiksi
+- `edukasi.html` — Materi Edukasi
 - `pelatihan.html` — Pelatihan Konselor
-- `konsultasi.html` — Konsultasi Rahasia & Kontak
-- `donasi.html` — Donasi
+- `lowongan.html` — Lowongan Kerja
+- `galeri.html` — Galeri Kegiatan
+- `konsultasi.html` — Konsultasi & Kontak
+- `donasi.html` — Informasi Donasi
 
-## Dependensi yang dirujuk oleh HTML
+## Teknologi
+- HTML, CSS, JavaScript tanpa bundler/build step.
+- Tailwind CSS dan Google Fonts melalui CDN.
+- GSAP + ScrollTrigger untuk animasi kata pada heading beranda.
+- Motion untuk entrance dan hover kartu.
+- Lenis untuk smooth scrolling.
+- `css/style.css` — design system dan responsive styling.
+- `js/layout.js` — header/footer dan navigasi bersama.
+- `js/site-motion.js` — progressive motion enhancement.
 
-Halaman menggunakan:
-- Tailwind CSS melalui CDN.
-- Google Fonts: Plus Jakarta Sans dan Poppins.
-- `css/style.css` — stylesheet bersama.
-- `js/layout.js` — render header/footer, navigasi mobile, dan accordion bersama.
+Library animasi dimuat dengan versi yang dikunci. Konten tetap dapat dibaca ketika animasi tidak tersedia atau pengunjung mengaktifkan reduced motion.
 
-Agar halaman dapat berjalan konsisten saat dibuka sebagai satu situs, tambahkan file CSS dan JavaScript tersebut pada folder `website/css/` dan `website/js/`, atau sesuaikan referensi path di seluruh halaman.
+## Pemeriksaan sebelum publikasi
+- Pastikan rekening, nama penerima, alamat, nomor telepon, dan email layanan masih aktif.
+- Verifikasi klaim legalitas, akreditasi, kemitraan, sejarah, dan informasi layanan dengan dokumen resmi.
+- Pastikan izin publikasi foto dan video tersedia.
+- Form konsultasi saat ini membuka WhatsApp dengan pesan yang sudah diisi; website tidak menyimpan data konsultasi.
+- Donasi saat ini menggunakan transfer manual; halaman belum terhubung ke payment gateway.
+- Gambar dan logo masih merujuk pada media eksternal website lama; pindahkan ke aset lokal setelah file sumber dan izinnya tersedia.
 
-## Catatan sebelum production
-
-- Form konsultasi dan donasi pada file HTML perlu dihubungkan ke backend/payment gateway; jangan menganggap submit demo sebagai transaksi atau pengiriman data yang benar-benar tersimpan.
-- Verifikasi nomor rekening, detail pembayaran, alamat, nomor telepon, klaim legalitas/akreditasi, serta seluruh informasi layanan sebelum dipublikasikan.
-- Halaman ini belum diuji end-to-end sebagai satu website dan belum dipasang ke hosting.
-
-
-## Galeri Foto
-
-Halaman `galeri.html` menampilkan foto fasilitas dan dokumentasi kegiatan yang ditautkan dari media publik resmi Yayasan Kasih Mulia. Navigasi utama dan footer sudah memuat tautan ke halaman galeri.
-
-
-## Catatan pemeliharaan
-- Header, footer, navigasi, dan tombol WhatsApp mobile dirender dari `js/layout.js`.
-- Aturan redirect 301 dicatat pada `../REDIRECTS.md`; penerapan perlu dilakukan pada Cloudflare/hosting.
-- Canonical, Open Graph, dan sitemap disesuaikan dengan URL GitHub Pages saat ini.
-- Aset gambar lokal belum selesai karena server gambar lama menolak unduhan; lihat `assets/img/README.md`.
+## Preview dan deployment
+Perubahan UI/UX dikerjakan di branch terpisah. Workflow GitHub Pages menerbitkan branch `main`; gabungkan perubahan setelah preview dan pemeriksaan selesai.

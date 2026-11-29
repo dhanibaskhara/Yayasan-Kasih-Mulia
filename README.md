@@ -1,16 +1,21 @@
 # Website Yayasan Kasih Mulia
 
-Repository untuk dokumentasi dan pengembangan website resmi Yayasan Kasih Mulia.
+Repository untuk pengembangan website Yayasan Kasih Mulia – Kedhaton Parahita.
 
-## Domain acuan
-- Website publik yang berhasil diperiksa: https://www.yayasankasihmulia.org/
-- Domain `.com` belum dapat diverifikasi saat crawl 26 November 2026.
+## Website
+- Website acuan: https://www.yayasankasihmulia.org/
+- Preview GitHub Pages: https://dhanibaskhara.github.io/Yayasan-Kasih-Mulia/
 
-## Dokumentasi
-- [Rekap Konten Website](docs/CONTENT-RECAP.md) — inventaris ringkas konten dan temuan audit awal.
-- [Rancangan Sitemap](docs/SITEMAP.md) — struktur navigasi, hierarki halaman, rekomendasi SEO, dan checklist implementasi.
+## Struktur
+- `website/` — halaman publik dan aset website.
+- `docs/CONTENT-RECAP.md` — inventaris konten dan temuan audit.
+- `docs/SITEMAP.md` — struktur navigasi dan rekomendasi SEO.
+- `REDIRECTS.md` — catatan redirect untuk hosting/domain.
 
-## Status
-- Repository: Private
-- Default branch: `main`
-- Tahap: dokumentasi awal; source code website belum dimasukkan.
+## Pengembangan
+Website menggunakan HTML, CSS, dan JavaScript tanpa proses build. Deployment GitHub Pages berjalan otomatis melalui GitHub Actions saat ada perubahan pada branch `main`.
+
+Pengembangan UI/UX terbaru dikerjakan di branch `uiux-refresh`. Periksa preview sebelum perubahan digabungkan ke `main`.
+
+## Catatan publikasi
+Verifikasi informasi legalitas, rekening donasi, alamat, nomor layanan, serta klaim kemitraan sebelum dipromosikan sebagai informasi resmi.
