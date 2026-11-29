@@ -92,7 +92,7 @@ main section h3 { line-height: 1.3; letter-spacing: -.025em; }
   -webkit-backdrop-filter: blur(14px);
 }
 #site-header .site-header-inner {
-  min-height: 88px;
+  min-height: 96px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -544,10 +544,10 @@ button:disabled, input:disabled, select:disabled, textarea:disabled {
 @media (max-width:767px) { #site-footer footer { padding-bottom:calc(5.5rem + env(safe-area-inset-bottom)); } .gallery-lightbox { padding:.65rem; border-radius:13px; } }
 
 
-/* Official Yayasan Kasih Mulia logo */
-#site-header .site-brand-logo { display:block; width: clamp(160px, 15vw, 210px); height: auto; max-height: 68px; object-fit: contain; object-position: left center; }
+/* Official Yayasan Kasih Mulia logo — larger for clear brand visibility */
+#site-header .site-brand-logo { display:block; width: clamp(180px, 16vw, 230px); height: auto; max-height: 74px; object-fit: contain; object-position: left center; }
 #site-footer .site-footer-logo { display:block; width:176px; height:auto; max-height:62px; object-fit:contain; object-position:left center; padding:.2rem; border-radius:8px; background:#fff; }
-@media (max-width:767px) { #site-header .site-header-inner { min-height:76px; } #site-header .site-brand-logo { width:150px; max-height:54px; } }
+@media (max-width:767px) { #site-header .site-header-inner { min-height:84px; } #site-header .site-brand-logo { width:180px; max-height:66px; } }
 
 
 /* Restrained line icons for service and program cards */
