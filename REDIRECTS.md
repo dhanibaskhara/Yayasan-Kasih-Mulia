@@ -19,5 +19,6 @@ Daftar ini untuk diterapkan kemudian pada Cloudflare Redirect Rules/Bulk Redirec
 | /donasi/ | /donasi.html | 301 |
 | /hubungi-kami/ | /konsultasi.html | 301 |
 | /gallery-kegiatan/ | /galeri.html | 301 |
+| /karir/ | /lowongan.html | 301 |
 
 Tujuan di atas mengasumsikan domain produksi berada di root. Jika masih memakai GitHub Pages project URL, sesuaikan destination dengan prefix `/Yayasan-Kasih-Mulia/`. Terapkan setelah halaman tujuan aktif dan diuji.
