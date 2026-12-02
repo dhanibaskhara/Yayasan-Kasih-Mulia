@@ -17,6 +17,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
 </head>
 <body class="page-home">
   <div id="site-header"></div>
@@ -42,8 +43,8 @@
           </div>
           <div class="home-hero-visual" data-motion-card>
             <div class="home-hero-image-shell">
-              <img src="https://www.yayasankasihmulia.org/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-28-at-3.45.35-PM.jpeg"
-                alt="Kegiatan pendampingan dan komunitas Yayasan Kasih Mulia" width="900" height="720"
+              <img src="assets/img/home1.jpg"
+                alt="Yayasan Kasih Mulia – Kedhaton Parahita" width="1400" height="600"
                 loading="eager" fetchpriority="high" decoding="async" />
               <div class="home-image-caption">
                 <span class="home-image-caption-mark" aria-hidden="true">YK</span>
@@ -248,27 +249,36 @@
       </div>
     </section>
 
-    <!-- TODO ASET: unduh kedua foto berikut ke assets/img/ dan ganti src dengan path lokal setelah akses media sumber tersedia. -->
-    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-16">
-      <div class="grid lg:grid-cols-12 gap-8 items-center">
-        <div class="lg:col-span-5">
-          <span class="text-xs font-bold uppercase tracking-wider text-[#0F5C5E]">Kerja Sama dan Pengembangan Profesional</span>
-          <h2 class="font-heading font-bold text-2xl sm:text-3xl text-[#0A3D3F] mt-2 mb-4">Mengembangkan kompetensi di bidang pendampingan adiksi</h2>
-          <p class="text-sm sm:text-base text-[#475569] mb-5">Melalui Parahita Training Provider, Yayasan Kasih Mulia mendukung pembelajaran dan pengembangan kapasitas profesional melalui materi serta kurikulum di bidang adiksi.</p>
-          <a href="pelatihan.html" class="btn-teal px-6 py-3 rounded-xl text-sm font-semibold">Pelajari Program Pelatihan</a>
-        </div>
-        <div class="lg:col-span-7 grid sm:grid-cols-2 gap-4">
-          <figure class="overflow-hidden rounded-2xl border border-[#D8E2E2] bg-white">
-            <img src="https://www.yayasankasihmulia.org/wp-content/uploads/2024/03/WhatsApp-Image-2024-03-18-at-11.31.04.jpeg" alt="Dokumentasi pelatihan Parahita Training Provider" loading="lazy" decoding="async" class="w-full aspect-[4/3] object-cover" />
-            <figcaption class="px-3 py-2 text-xs text-[#475569]">Dokumentasi pelatihan</figcaption>
-          </figure>
-          <figure class="overflow-hidden rounded-2xl border border-[#D8E2E2] bg-white">
-            <img src="https://www.yayasankasihmulia.org/wp-content/uploads/2025/02/WhatsApp-Image-2024-07-08-at-10.00.53-AM.jpeg" alt="Informasi kerja sama Parahita Training Provider dengan Drug Advisory Programme – Colombo Plan" loading="lazy" decoding="async" class="w-full aspect-[4/3] object-contain" />
-            <figcaption class="px-3 py-2 text-xs text-[#475569]">Informasi kerja sama dan kurikulum</figcaption>
-          </figure>
-        </div>
+    <section id="kerja-sama-pelatihan" aria-labelledby="kerja-sama-title" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-16">
+      <div class="max-w-3xl mb-6">
+        <h2 id="kerja-sama-title" class="font-heading font-bold text-2xl sm:text-3xl text-[#0A3D3F] mb-4">Program Kerjasama dan Pelatihan Kurikulum Drug Advisory Programme Colombo Plan</h2>
+        <p class="text-sm sm:text-base text-[#475569]">Parahita Training Provider menyelenggarakan pelatihan kurikulum dasar dan lanjutan bagi profesional dan praktisi di bidang adiksi.</p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-6">
+        <img src="assets/img/colombo-plan-1.jpg" alt="Dokumentasi program pelatihan Colombo Plan, foto 1" width="1024" height="768" loading="lazy" decoding="async" class="block w-full h-auto rounded-2xl border border-[#D8E2E2]" />
+        <img src="assets/img/colombo-plan-2.jpg" alt="Dokumentasi program pelatihan Colombo Plan, foto 2" width="960" height="720" loading="lazy" decoding="async" class="block w-full h-auto rounded-2xl border border-[#D8E2E2]" />
+        <img src="assets/img/colombo-plan-3.jpg" alt="Dokumentasi program pelatihan Colombo Plan, foto 3" width="960" height="720" loading="lazy" decoding="async" class="block w-full h-auto rounded-2xl border border-[#D8E2E2]" />
+      </div>
+      <a href="pelatihan.html" class="btn-teal px-6 py-3 rounded-xl text-sm font-semibold">Pelajari Program Pelatihan</a>
+    </section>
+
+    <section id="pengumuman-pelatihan" aria-labelledby="pengumuman-pelatihan-title" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-14 lg:pb-16">
+      <div class="rounded-3xl border border-[#D8E2E2] bg-white p-6 sm:p-9 shadow-sm">
+        <h2 id="pengumuman-pelatihan-title" class="font-heading font-bold text-2xl sm:text-3xl text-[#0A3D3F] mb-6">Pengumuman Pelatihan</h2>
+        <dl class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-5 text-sm">
+          <div><dt class="font-bold text-[#0A3D3F]">Hari</dt><dd class="mt-1 text-[#475569]">Akan diumumkan</dd></div>
+          <div><dt class="font-bold text-[#0A3D3F]">Tanggal</dt><dd class="mt-1 text-[#475569]">Akan diumumkan</dd></div>
+          <div><dt class="font-bold text-[#0A3D3F]">Waktu</dt><dd class="mt-1 text-[#475569]">Akan diumumkan</dd></div>
+          <div><dt class="font-bold text-[#0A3D3F]">Platform</dt><dd class="mt-1 text-[#475569]">Zoom</dd></div>
+          <div><dt class="font-bold text-[#0A3D3F]">Biaya investasi</dt><dd class="mt-1 text-[#475569]">Akan diumumkan</dd></div>
+          <div>
+            <dt class="font-bold text-[#0A3D3F]">Kontak pendaftaran</dt>
+            <dd class="mt-1 text-[#475569]">Glenn · <a href="https://wa.me/62811185667" class="font-semibold text-[#0F5C5E] underline">0811-185667 (WhatsApp)</a></dd>
+          </div>
+        </dl>
       </div>
     </section>
+
     <section class="bg-white border-y border-[#D8E2E2] py-12 lg:py-14">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="max-w-3xl mb-8">

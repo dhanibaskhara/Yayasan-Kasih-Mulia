@@ -609,7 +609,7 @@ button:disabled, input:disabled, select:disabled, textarea:disabled {
 .home-hero-visual { position:relative; max-width:590px; margin-left:auto; }
 .home-hero-image-shell { position:relative; padding:12px; border:1px solid rgba(255,255,255,.7); border-radius:34px; background:rgba(255,255,255,.52); box-shadow:0 28px 70px rgba(16,58,51,.15); transform:rotate(1.4deg); }
 .home-hero-image-shell::before { position:absolute; z-index:-1; inset:22px -18px -18px 22px; border:1px solid rgba(185,103,73,.28); border-radius:30px; content:""; }
-.home-hero-image-shell img { display:block; width:100%; aspect-ratio:4/4.25; border-radius:25px; object-fit:cover; object-position:center; }
+.home-hero-image-shell img { display:block; width:100%; aspect-ratio:16/9; border-radius:25px; object-fit:cover; object-position:center; }
 .home-image-caption { position:absolute; right:24px; bottom:24px; left:24px; display:flex; align-items:center; gap:.8rem; padding:.9rem 1rem; border:1px solid rgba(255,255,255,.35); border-radius:18px; background:rgba(16,58,51,.78); color:#fff; backdrop-filter:blur(14px); }
 .home-image-caption-mark { display:inline-grid; flex:0 0 40px; width:40px; height:40px; place-items:center; border:1px solid rgba(255,255,255,.25); border-radius:13px; background:rgba(255,255,255,.12); font-size:.72rem; font-weight:900; letter-spacing:.05em; }
 .home-image-caption strong,.home-image-caption small { display:block; }
@@ -643,7 +643,7 @@ button:disabled, input:disabled, select:disabled, textarea:disabled {
   .home-hero{padding:3.25rem 0 3.2rem!important}.home-hero-grid{grid-template-columns:minmax(0,1fr);gap:2.1rem}
   .home-hero h1{font-size:clamp(2.45rem,11vw,3.3rem)!important;line-height:1.08}.home-hero-lead{font-size:.98rem;line-height:1.72}
   .home-hero-actions{display:grid;grid-template-columns:minmax(0,1fr);margin-top:1.55rem}.home-cta-primary,.home-cta-secondary{width:100%;min-height:52px}
-  .home-hero-image-shell{padding:8px;border-radius:24px;transform:none}.home-hero-image-shell img{aspect-ratio:4/3.2;border-radius:18px}
+  .home-hero-image-shell{padding:8px;border-radius:24px;transform:none}.home-hero-image-shell img{border-radius:18px}
   .home-image-caption{right:16px;bottom:16px;left:16px;padding:.7rem .8rem;border-radius:14px}
   .home-visual-note{top:-12px;right:6px;max-width:190px;padding:.65rem .75rem;font-size:.68rem}
   .home-trust-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}.home-trust-item{padding:.75rem .25rem}
