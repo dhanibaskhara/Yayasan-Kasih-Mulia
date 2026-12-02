@@ -285,12 +285,40 @@
     });
   }
 
+  function initHeroParallax() {
+    const hero = document.querySelector('.home-hero');
+    if (!hero) return;
+    const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let frameId = 0;
+
+    function update() {
+      frameId = 0;
+      if (motionPreference.matches) {
+        hero.style.removeProperty('--hero-offset');
+        return;
+      }
+      const bounds = hero.getBoundingClientRect();
+      const offset = Math.min(Math.max(-bounds.top * 0.25, 0), bounds.height * 0.12);
+      hero.style.setProperty('--hero-offset', offset + 'px');
+    }
+
+    function scheduleUpdate() {
+      if (!frameId) frameId = window.requestAnimationFrame(update);
+    }
+
+    window.addEventListener('scroll', scheduleUpdate, { passive: true });
+    window.addEventListener('resize', scheduleUpdate);
+    motionPreference.addEventListener('change', scheduleUpdate);
+    update();
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
     renderHeader();
     renderFooter();
     initAccordions();
     initImageLightbox();
     initFloatingWhatsapp();
+    initHeroParallax();
     import(new URL('site-motion.js', layoutScriptUrl).href).catch(function (error) {
       console.warn('YKM motion enhancements could not be loaded:', error);
     });
