@@ -23,8 +23,8 @@
   <div id="site-header"></div>
 
   <main id="main-content">
-    <section class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
-      <div class="text-center max-w-2xl mx-auto mb-10">
+    <section class="donation-layout max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
+      <div class="max-w-3xl mb-8">
         <span class="inline-block px-3.5 py-1 rounded-full bg-[#FDF2EE] text-[#963A1A] text-xs font-semibold mb-3">
           Yayasan Kasih Mulia
         </span>
@@ -37,18 +37,12 @@
         <p class="text-[#475569] text-sm sm:text-base mt-3">Anda dapat membuat dampak yang mengubah hidup pada kehidupan orang-orang yang beralih ke kami untuk bantuan. Anda dapat membantu mereka dengan cara menyumbang ke Yayasan Kasih Mulia.</p>
       </div>
 
-      <figure class="max-w-2xl mx-auto mb-10 overflow-hidden rounded-2xl border border-[#D8E2E2] bg-white">
-        <img src="assets/img/KMF-DONASI-1.png"
-             alt="Infografis informasi donasi Yayasan Kasih Mulia"
-             loading="lazy" decoding="async" class="w-full h-auto object-contain" />
-        <figcaption class="px-4 py-2.5 text-xs text-[#475569]">Informasi donasi Yayasan Kasih Mulia</figcaption>
-      </figure>
 
       <!-- Mode Switcher: Donasi Online vs Donasi Barang & CSR -->
-      <div class="flex justify-center mb-8">
+      <div class="flex mb-6">
         <div class="inline-flex bg-white border border-[#D8E2E2] p-1 rounded-2xl" role="tablist" aria-label="Pilih metode donasi">
-          <button type="button" id="tab-online" role="tab" aria-selected="true" aria-controls="panel-online" class="px-5 py-2.5 rounded-xl text-sm font-semibold bg-[#0F5C5E] text-white">Transfer Bank</button>
-          <button type="button" id="tab-csr" role="tab" aria-selected="false" aria-controls="panel-csr" class="px-5 py-2.5 rounded-xl text-sm font-semibold text-[#475569]">Donasi Barang &amp; CSR</button>
+          <button type="button" id="tab-online" role="tab" aria-selected="true" aria-controls="panel-online" class="px-3 sm:px-5 py-2.5 rounded-xl text-sm font-semibold text-center bg-[#0F5C5E] text-white">Transfer Bank</button>
+          <button type="button" id="tab-csr" role="tab" aria-selected="false" aria-controls="panel-csr" class="px-3 sm:px-5 py-2.5 rounded-xl text-sm font-semibold text-center text-[#475569]">Donasi Barang &amp; CSR</button>
         </div>
       </div>
 
@@ -90,7 +84,6 @@
               <li><strong class="text-[#123E39]">Simpan bukti transfer:</strong> bukti diperlukan untuk membantu pencocokan donasi.</li>
               <li><strong class="text-[#123E39]">Butuh bantuan?</strong> Hubungi tim yayasan melalui WhatsApp atau telepon kantor.</li>
             </ul>
-            <a href="tentang.html#transparansi" class="inline-flex text-sm font-semibold text-[#17665D] underline">Lihat informasi transparansi &rarr;</a>
           </div>
           <div class="rounded-3xl bg-[#123E39] text-white p-6">
             <p class="text-xs font-bold uppercase tracking-wider text-[#C8E0D4] mb-2">Dukungan Anda berarti</p>
@@ -101,7 +94,7 @@
       </div>
 
       <!-- Panel 2: Donasi Barang & Transfer Langsung / CSR -->
-      <div id="panel-csr" role="tabpanel" aria-labelledby="tab-csr" hidden class="max-w-3xl mx-auto bg-white rounded-3xl border border-[#D8E2E2] p-7 sm:p-9 space-y-6">
+      <div id="panel-csr" role="tabpanel" aria-labelledby="tab-csr" hidden class="bg-white rounded-3xl border border-[#D8E2E2] p-7 sm:p-9 space-y-6">
         <h2 class="font-heading font-bold text-2xl text-[#0A3D3F]">Transfer Langsung Korporasi / CSR &amp; Sumbangan Barang</h2>
         <div class="p-5 rounded-2xl bg-[#EDF6F6] border border-[#D8E2E2]">
           <p class="text-xs font-bold uppercase text-[#0F5C5E] mb-1">Rekening Resmi Yayasan</p>
@@ -119,6 +112,12 @@
           </div>
         </div>
       </div>
+      <figure class="max-w-lg mx-auto mt-12 overflow-hidden rounded-2xl border border-[#D8E2E2] bg-white">
+        <img src="assets/img/KMF-DONASI-1.png"
+             alt="Infografis informasi donasi Yayasan Kasih Mulia"
+             loading="lazy" decoding="async" class="w-full h-auto object-contain" />
+        <figcaption class="px-4 py-2.5 text-xs text-[#475569]">Informasi donasi Yayasan Kasih Mulia</figcaption>
+      </figure>
     </section>
   </main>
 
@@ -135,11 +134,11 @@
         panelBank.hidden = showCsr;
         panelCsr.hidden = !showCsr;
         tabBank.className = showCsr
-          ? 'px-5 py-2.5 rounded-xl text-sm font-semibold text-[#475569]'
-          : 'px-5 py-2.5 rounded-xl text-sm font-semibold bg-[#17665D] text-white';
+          ? 'px-3 sm:px-5 py-2.5 rounded-xl text-sm font-semibold text-center text-[#475569]'
+          : 'px-3 sm:px-5 py-2.5 rounded-xl text-sm font-semibold text-center bg-[#17665D] text-white';
         tabCsr.className = showCsr
-          ? 'px-5 py-2.5 rounded-xl text-sm font-semibold bg-[#17665D] text-white'
-          : 'px-5 py-2.5 rounded-xl text-sm font-semibold text-[#475569]';
+          ? 'px-3 sm:px-5 py-2.5 rounded-xl text-sm font-semibold text-center bg-[#17665D] text-white'
+          : 'px-3 sm:px-5 py-2.5 rounded-xl text-sm font-semibold text-center text-[#475569]';
         tabBank.setAttribute('aria-selected', String(!showCsr));
         tabCsr.setAttribute('aria-selected', String(showCsr));
       }

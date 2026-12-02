@@ -165,7 +165,6 @@
           '<div class="site-footer-bottom mt-12 pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">',
             '<p class="text-xs text-teal-100">Copyright © Kasih Mulia Foundation</p>',
             '<div class="flex flex-wrap gap-x-5 gap-y-2 text-xs">',
-              '<a class="text-teal-100 hover:text-white underline" href="tentang.html#transparansi">Transparansi</a>',
               '<a class="text-teal-100 hover:text-white underline" href="konsultasi.html">Konsultasi &amp; Kontak</a>',
               '<a class="text-teal-100 hover:text-white underline" href="donasi.html">Dukung Pemulihan</a>',
             '</div>',
