@@ -15,13 +15,9 @@ Direktori ini disiapkan untuk gambar situs. Pengunduhan langsung ke server media
 - `Bimtek.jpg`
 - `KMF-DONASI-1.png`
 - `KedatonP-1-819x1024.png`
-- `KedatonP-1.png`
 - `WhatsApp-Image-2024-03-14-at-14.57.58.jpeg`
-- `WhatsApp-Image-2024-03-18-at-11.31.04.jpeg`
 - `WhatsApp-Image-2024-07-08-at-10.00.53-AM.jpeg`
 - `lepas-merpati-1.png`
-- `WhatsApp-Image-2026-01-07-at-3.34.38-PM.jpeg`
-- `WhatsApp-Image-2026-09-28-at-3.45.35-PM-1024x723.jpeg`
 - `WhatsApp-Image-2026-09-28-at-3.45.35-PM.jpeg`
 - `kurikulum-4-6-1024x576.jpg`
 
