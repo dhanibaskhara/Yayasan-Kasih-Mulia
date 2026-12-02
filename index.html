@@ -18,6 +18,46 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="css/style.css" />
   <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+  <style>
+    /* Homepage training announcement — scoped to this section. */
+    #pengumuman-pelatihan .training-event{background:#fff;border:1px solid var(--ykm-line);border-radius:24px;overflow:hidden;box-shadow:var(--ykm-shadow-soft)}
+    #pengumuman-pelatihan .training-event-header{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem clamp(1.2rem,3vw,2.5rem);border-bottom:1px solid var(--ykm-line)}
+    #pengumuman-pelatihan .training-event-label{font-family:'Plus Jakarta Sans',sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--ykm-green);margin:0;line-height:1.45}
+    #pengumuman-pelatihan .training-event-partners{display:flex;align-items:center;gap:.85rem;flex-shrink:0}
+    #pengumuman-pelatihan .training-event-partners img{width:auto;height:46px;max-width:100%;object-fit:contain;border-radius:4px;background:transparent}
+    #pengumuman-pelatihan .training-event-body{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:stretch}
+    #pengumuman-pelatihan .training-event-intro{min-width:0;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:clamp(1.5rem,3.5vw,3rem) clamp(1.2rem,3vw,2.5rem)}
+    #pengumuman-pelatihan .training-event-provider{font-size:.79rem;font-weight:700;color:var(--ykm-green);margin:0 0 .6rem}
+    #pengumuman-pelatihan .training-event-title{font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.9rem,3.1vw,3.15rem);font-weight:500;line-height:1.12;letter-spacing:-.04em;margin:0;color:var(--ykm-forest-deep);text-wrap:initial}
+    #pengumuman-pelatihan .training-event-description{color:var(--ykm-muted);font-size:clamp(.94rem,1.2vw,1.1rem);line-height:1.65;margin:.9rem 0 1.15rem;max-width:34ch}
+    #pengumuman-pelatihan .training-event-format{display:inline-flex;align-items:center;gap:.45rem;background:var(--ykm-green-soft);color:var(--ykm-forest-deep);border-radius:8px;padding:.45rem .7rem;font-size:.78rem;font-weight:600;line-height:1.4}
+    #pengumuman-pelatihan svg{width:1.15rem;height:1.15rem;flex:none}
+    #pengumuman-pelatihan .training-event-details{min-width:0;background:#f1f5ef;padding:clamp(1.5rem,3vw,2.5rem) clamp(1.2rem,2.8vw,2.2rem);display:flex;flex-direction:column;justify-content:center}
+    #pengumuman-pelatihan .training-event-facts{display:grid;grid-template-columns:minmax(0,1fr);gap:1.1rem;margin:0}
+    #pengumuman-pelatihan .training-event-fact{min-width:0}
+    #pengumuman-pelatihan .training-event-fact dt{display:flex;align-items:center;gap:.4rem;font-size:.76rem;font-weight:700;color:var(--ykm-green);margin:0 0 .35rem}
+    #pengumuman-pelatihan .training-event-fact dd{margin:0}
+    #pengumuman-pelatihan .training-event-fact strong{display:block;color:var(--ykm-forest-deep);font-size:1.12rem;line-height:1.4;font-weight:700}
+    #pengumuman-pelatihan .training-event-fact .training-event-price{font-size:1.6rem;letter-spacing:-.045em}
+    #pengumuman-pelatihan .training-event-fact dd span{display:block;color:var(--ykm-muted);font-size:.8rem;line-height:1.6;margin-top:.15rem}
+    #pengumuman-pelatihan .training-event-register{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:1rem;margin-top:1.25rem;padding-top:1.1rem;border-top:1px solid var(--ykm-line)}
+    #pengumuman-pelatihan .training-event-contact{display:flex;flex-direction:column;font-size:.8rem;color:var(--ykm-muted);line-height:1.55}
+    #pengumuman-pelatihan .training-event-contact strong{color:var(--ykm-forest-deep);font-size:.9rem}
+    #pengumuman-pelatihan .training-event-contact a{color:var(--ykm-green);text-decoration:underline;font-weight:600}
+    #pengumuman-pelatihan .training-event-cta{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px;padding:.8rem 1rem;background:var(--ykm-forest);color:#fff;border-radius:10px;text-decoration:none;font-size:.82rem;font-weight:700;line-height:1.4;transition:background .2s ease}
+    #pengumuman-pelatihan .training-event-cta:hover{background:var(--ykm-forest-deep);color:#fff}
+    #pengumuman-pelatihan .training-event-footer{padding:.8rem clamp(1.2rem,3vw,2.5rem);border-top:1px solid var(--ykm-line);color:var(--ykm-muted);font-size:.78rem;line-height:1.6}
+    @media(min-width:1150px){#pengumuman-pelatihan .training-event-facts{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);column-gap:1rem}}
+    @media(max-width:767px){
+      #pengumuman-pelatihan .training-event-body{grid-template-columns:minmax(0,1fr)}
+      #pengumuman-pelatihan .training-event-header{flex-wrap:wrap;gap:.7rem}
+      #pengumuman-pelatihan .training-event-partners img{height:38px}
+      #pengumuman-pelatihan .training-event-break{display:none}
+      #pengumuman-pelatihan .training-event-register{align-items:stretch;flex-direction:column}
+      #pengumuman-pelatihan .training-event-cta{width:100%}
+    }
+    @media(prefers-reduced-motion:reduce){#pengumuman-pelatihan .training-event-cta{transition:none}}
+  </style>
 </head>
 <body class="page-home">
   <div id="site-header"></div>
@@ -239,44 +279,41 @@
       <a href="pelatihan.html" class="btn-teal px-6 py-3 rounded-xl text-sm font-semibold">Pelajari Program Pelatihan</a>
     </section>
 
-    <section id="pengumuman-pelatihan" aria-labelledby="pengumuman-pelatihan-title" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-14 lg:pb-16">
-      <div class="rounded-3xl border border-[#D8E2E2] bg-white p-6 sm:p-9 lg:p-12 shadow-sm">
-        <h2 id="pengumuman-pelatihan-title" class="font-heading font-bold text-2xl sm:text-3xl text-[#0A3D3F] mb-6">Pengumuman Pelatihan</h2>
-        <div class="grid lg:grid-cols-2 gap-8 lg:items-start">
-          <div>
-            <div class="flex flex-wrap items-center gap-4 mb-6">
-              <img src="assets/img/colombo-plan-dap.jpg" width="324" height="145" alt="The Colombo Plan, DAP Drug Advisory Programme, Approved Training Provider" loading="lazy" decoding="async" class="w-40 h-auto rounded-md" />
-              <img src="assets/img/parahita-training-provider.jpg" width="164" height="163" alt="Parahita Training Provider" loading="lazy" decoding="async" class="w-20 h-auto rounded-md" />
-            </div>
-            <p class="font-bold text-sm tracking-wide text-[#0F5C5E] mb-2">PARAHITA TRAINING PROVIDER</p>
-            <p class="text-sm font-semibold text-[#475569]">PELATIHAN</p>
-            <h3 class="font-heading font-bold text-2xl sm:text-3xl text-[#0A3D3F] mt-1">UNIVERSAL TREATMENT CURRICULUM 4</h3>
-            <p class="text-[#475569] mt-3">Keterampilan Konseling Dasar untuk Profesional Adiksi</p>
+    <section id="pengumuman-pelatihan" aria-labelledby="pengumuman-pelatihan-title" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <article class="training-event">
+        <header class="training-event-header">
+          <h2 id="pengumuman-pelatihan-title" class="training-event-label">Pengumuman Pelatihan</h2>
+          <div class="training-event-partners" aria-label="Mitra pelatihan">
+            <img src="assets/img/colombo-plan-dap.jpg" width="324" height="145" alt="The Colombo Plan, DAP Drug Advisory Programme, Approved Training Provider" loading="lazy" decoding="async" />
+            <img src="assets/img/parahita-training-provider.jpg" width="164" height="163" alt="Parahita Training Provider" loading="lazy" decoding="async" />
           </div>
-          <div class="rounded-2xl bg-[#EDF6F6] p-5 sm:p-7">
-            <dl class="grid sm:grid-cols-2 gap-5 text-sm">
-              <div>
-                <dt class="font-bold text-[#0A3D3F]">Jadwal</dt>
-                <dd class="mt-1 text-[#475569]">
-                  Senin–Sabtu, <time datetime="2026-12-14">14</time>–<time datetime="2026-12-19">19 Desember 2026</time><br />
-                  Pukul <time datetime="09:00">09.00 WIB</time> – Selesai
-                </dd>
+        </header>
+        <div class="training-event-body">
+          <div class="training-event-intro">
+            <p class="training-event-provider">Parahita Training Provider</p>
+            <h3 class="training-event-title">Universal Treatment<br class="training-event-break" /> Curriculum 4</h3>
+            <p class="training-event-description">Keterampilan Konseling Dasar untuk Profesional Adiksi</p>
+            <div class="training-event-format"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="13" height="14" rx="2"/><path d="m16 10 5-3v10l-5-3"/></svg>Pelatihan online melalui Zoom</div>
+          </div>
+          <div class="training-event-details">
+            <dl class="training-event-facts">
+              <div class="training-event-fact">
+                <dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>Jadwal</dt>
+                <dd><strong><time datetime="2026-12-14">14</time>–<time datetime="2026-12-19">19 Desember 2026</time></strong><span>Senin–Sabtu · 09.00 WIB – selesai</span></dd>
               </div>
-              <div><dt class="font-bold text-[#0A3D3F]">Tempat</dt><dd class="mt-1 text-[#475569]">Zoom</dd></div>
-              <div>
-                <dt class="font-bold text-[#0A3D3F]">Investasi</dt>
-                <dd class="mt-1 text-[#475569]">Rp 875.000<br />(Sertifikat dan modul)</dd>
-              </div>
-              <div>
-                <dt class="font-bold text-[#0A3D3F]">Pendaftaran</dt>
-                <dd class="mt-1 text-[#475569]">Bro Glenn <a href="https://wa.me/62811185667" class="font-semibold text-[#0F5C5E] underline whitespace-nowrap">+62 811-185-667</a></dd>
+              <div class="training-event-fact">
+                <dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h3"/></svg>Investasi</dt>
+                <dd><strong class="training-event-price">Rp 875.000</strong><span>Termasuk sertifikat dan modul</span></dd>
               </div>
             </dl>
-            <a href="https://wa.me/62811185667" class="btn-teal inline-flex mt-6 px-6 py-3 rounded-xl text-sm font-semibold">Daftarkan Diri Anda Segera!</a>
-            <p class="mt-4 text-sm text-[#475569]">Follow <strong>@parahitatraining</strong> di Facebook, Instagram, dan YouTube.</p>
+            <div class="training-event-register">
+              <div class="training-event-contact"><span>Informasi &amp; pendaftaran</span><strong>Bro Glenn</strong><a href="https://wa.me/62811185667">+62 811-185-667</a></div>
+              <a href="https://wa.me/62811185667" class="training-event-cta">Daftar via WhatsApp <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10h13m-5-5 5 5-5 5"/></svg></a>
+            </div>
           </div>
         </div>
-      </div>
+        <footer class="training-event-footer">Ikuti <strong>@parahitatraining</strong> di Facebook, Instagram, dan YouTube.</footer>
+      </article>
     </section>
 
     <section class="bg-white border-y border-[#D8E2E2] py-12 lg:py-14">
