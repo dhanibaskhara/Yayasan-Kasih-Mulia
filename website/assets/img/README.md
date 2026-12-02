@@ -14,7 +14,7 @@ Direktori ini disiapkan untuk gambar situs. Pengunduhan langsung ke server media
 - `adc-img.jpg`
 - `Bimtek.jpg`
 - `KMF-DONASI-1.png`
-- `KedatonP-1-819x1024.png`
+- `pageheader9.jpg`
 - `WhatsApp-Image-2024-03-14-at-14.57.58.jpeg`
 - `WhatsApp-Image-2024-07-08-at-10.00.53-AM.jpeg`
 - `lepas-merpati-1.png`
