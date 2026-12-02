@@ -13,7 +13,6 @@ Direktori ini disiapkan untuk gambar situs. Pengunduhan langsung ke server media
 - `gallery-img8.jpg`
 - `adc-img.jpg`
 - `Bimtek.jpg`
-- `KMF-DONASI-1.png`
 - `pageheader9.jpg`
 - `WhatsApp-Image-2024-03-14-at-14.57.58.jpeg`
 - `WhatsApp-Image-2024-07-08-at-10.00.53-AM.jpeg`
