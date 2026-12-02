@@ -43,7 +43,7 @@
           '<span>Yayasan Kasih Mulia – Kedhaton Parahita</span>',
           '<div class="flex items-center gap-3 sm:gap-5">',
             '<a href="mailto:info@yayasankasihmulia.org">info@yayasankasihmulia.org</a>',
-            '<a href="' + whatsappUrl + '" target="_blank" rel="noopener noreferrer">WhatsApp Admisi ↗</a>',
+            '<a href="' + whatsappUrl + '" target="_blank" rel="noopener noreferrer">WhatsApp Admisi</a>',
           '</div>',
         '</div>',
       '</div>',
@@ -106,7 +106,7 @@
 
       document.addEventListener('click', function (event) {
         if (menuBtn.getAttribute('aria-expanded') === 'true' &&
-            !mobileMenu.contains(event.target) && !menuBtn.contains(event.target)) {
+            !event.composedPath().includes(mobileMenu) && !event.composedPath().includes(menuBtn)) {
           closeMenu(false);
         }
       });
@@ -150,7 +150,7 @@
               '<p class="text-sm leading-relaxed mb-3">Jln. Pluit Karang Permai Blok T7 Selatan No. 40–42, Jakarta Utara, DKI Jakarta, Indonesia</p>',
               '<a class="site-footer-link" href="tel:+62216683545">Telp: (021) 668-3545</a>',
               '<a class="site-footer-link" href="mailto:info@yayasankasihmulia.org">info@yayasankasihmulia.org</a>',
-              '<a class="site-footer-link" href="https://www.google.co.id/maps/place/Yayasan+Kasih+Mulia/@-6.1218866,106.7750207,17z" target="_blank" rel="noopener noreferrer">Buka lokasi di peta ↗</a>',
+              '<a class="site-footer-link" href="https://www.google.co.id/maps/place/Yayasan+Kasih+Mulia/@-6.1218866,106.7750207,17z" target="_blank" rel="noopener noreferrer">Buka lokasi di peta</a>',
             '</div>',
             '<div>',
               '<h3 class="site-footer-heading">Lokasi Layanan</h3>',
@@ -171,30 +171,8 @@
             '</div>',
           '</div>',
         '</div>',
-      '</footer>',
-      '<a class="mobile-whatsapp-fab" href="https://wa.me/628111632752?text=Halo%20Yayasan%20Kasih%20Mulia%2C%20saya%20ingin%20berkonsultasi%20secara%20rahasia." target="_blank" rel="noopener noreferrer" aria-label="Konsultasi melalui WhatsApp">',
-        '<span aria-hidden="true">WA</span><span>WhatsApp</span>',
-      '</a>'
+      '</footer>'
     ].join('');
-  }
-
-  function initFloatingWhatsapp() {
-    const fab = document.querySelector('.mobile-whatsapp-fab');
-    if (!fab) return;
-    function updateVisibility() {
-      if (window.innerWidth > 767) { fab.classList.add('is-obscured'); return; }
-      const f = fab.getBoundingClientRect();
-      let overlap = false;
-      document.querySelectorAll('main a[class*="btn-"], main button, #site-footer footer').forEach(function(el) {
-        if (overlap) return;
-        const r = el.getBoundingClientRect();
-        if (r.width && r.height && r.right > f.left && r.left < f.right && r.bottom > f.top && r.top < f.bottom) overlap = true;
-      });
-      fab.classList.toggle('is-obscured', overlap);
-    }
-    window.addEventListener('scroll', updateVisibility, {passive:true});
-    window.addEventListener('resize', updateVisibility);
-    updateVisibility();
   }
 
   function initImageLightbox() {
@@ -317,7 +295,6 @@
     renderFooter();
     initAccordions();
     initImageLightbox();
-    initFloatingWhatsapp();
     initHeroParallax();
     import(new URL('site-motion.js', layoutScriptUrl).href).catch(function (error) {
       console.warn('YKM motion enhancements could not be loaded:', error);
