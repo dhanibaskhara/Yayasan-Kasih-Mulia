@@ -25,6 +25,25 @@
     #dokumentasi-pelatihan .training-photo-frame img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;background:transparent}
     #dokumentasi-pelatihan figcaption{flex:1}
     @media(max-width:767px){#dokumentasi-pelatihan .training-photo-frame{aspect-ratio:auto}#dokumentasi-pelatihan .training-photo-frame img{height:auto}}
+
+    /* Upcoming training: compact cards with full-size poster links. */
+    #jadwal-pelatihan .upcoming-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}
+    #jadwal-pelatihan .upcoming-card{display:flex;flex-direction:column;min-width:0;border:1px solid var(--ykm-line);border-radius:20px;background:#fff;box-shadow:var(--ykm-shadow-soft);overflow:hidden}
+    #jadwal-pelatihan .upcoming-poster{display:block;padding:1rem 1rem .65rem;background:#f1f5ef;text-align:center;text-decoration:none;color:#17483F}
+    #jadwal-pelatihan .upcoming-poster img{display:block;width:100%;max-width:380px;height:auto;aspect-ratio:1600/1131;object-fit:contain;margin:0 auto;border-radius:10px;background:transparent}
+    #jadwal-pelatihan .upcoming-poster span{display:block;margin-top:.55rem;font-size:.75rem;font-weight:700}
+    #jadwal-pelatihan .upcoming-info{display:flex;flex:1;flex-direction:column;gap:.55rem;padding:clamp(1.1rem,2.5vw,1.6rem)}
+    #jadwal-pelatihan .upcoming-kicker{font-size:.75rem;font-weight:700;color:#0F5C5E}
+    #jadwal-pelatihan .upcoming-title{font-size:clamp(1.3rem,2.4vw,1.75rem);font-weight:700;line-height:1.25;color:#0A3D3F;margin:0}
+    #jadwal-pelatihan .upcoming-topic{font-size:.9rem;color:#475569;line-height:1.6;margin:0}
+    #jadwal-pelatihan .upcoming-facts{display:grid;gap:.65rem;margin:.5rem 0 0;padding-top:.85rem;border-top:1px solid var(--ykm-line)}
+    #jadwal-pelatihan .upcoming-facts dt{font-size:.72rem;font-weight:700;color:#0F5C5E}
+    #jadwal-pelatihan .upcoming-facts dd{font-size:.9rem;color:#183C33;margin:.12rem 0 0;font-weight:600;line-height:1.45}
+    #jadwal-pelatihan .upcoming-contact{margin-top:auto;padding-top:.75rem;font-size:.82rem;color:#475569}
+    #jadwal-pelatihan .upcoming-cta{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:.7rem 1rem;border-radius:10px;background:#17483F;color:#fff;text-decoration:none;font-size:.85rem;font-weight:700;margin-top:.4rem}
+    #jadwal-pelatihan .upcoming-cta:hover{background:#103A33;color:#fff}
+    #jadwal-pelatihan a:focus-visible{outline:2px solid #0F5C5E;outline-offset:3px}
+    @media(max-width:767px){#jadwal-pelatihan .upcoming-grid{grid-template-columns:minmax(0,1fr)}#jadwal-pelatihan .upcoming-poster img{max-width:300px}}
   </style>
 </head>
 <body>
@@ -58,6 +77,54 @@
           Parahita Training Provider resmi ditunjuk oleh Colombo Plan – International Centre for Certification and Education of Addiction Professionals (ICCE) untuk mengadakan pelatihan-pelatihan program berbasis kurikulum untuk menjadi konselor adiksi yang professional.
         </p>
       </div>
+    </section>
+
+    <!-- Jadwal pelatihan mendatang -->
+    <section id="jadwal-pelatihan" aria-labelledby="jadwal-pelatihan-title" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-10">
+      <div class="max-w-3xl mb-6">
+        <span class="text-xs font-bold uppercase tracking-wider text-[#0F5C5E]">Parahita Training Provider</span>
+        <h2 id="jadwal-pelatihan-title" class="font-heading font-bold text-2xl sm:text-3xl text-[#0A3D3F] mt-2 mb-2">Jadwal Pelatihan Mendatang</h2>
+        <p class="text-sm text-[#475569]">Informasi jadwal dan pendaftaran pelatihan Universal Treatment Curriculum.</p>
+      </div>
+      <div class="upcoming-grid">
+        <article class="upcoming-card">
+          <a class="upcoming-poster" href="assets/img/utc-4-batch-2-januari-2027.jpeg" target="_blank" rel="noopener noreferrer" aria-label="Buka poster UTC 4 Batch 2 ukuran penuh di tab baru">
+            <img src="assets/img/utc-4-batch-2-januari-2027.jpeg" width="1600" height="1131" alt="Poster UTC 4 Batch 2, Senin–Sabtu, 11–16 Januari 2027" loading="lazy" decoding="async" />
+            <span>Lihat poster lengkap ↗</span>
+          </a>
+          <div class="upcoming-info">
+            <p class="upcoming-kicker">Universal Treatment Curriculum 4</p>
+            <h3 class="font-heading upcoming-title">UTC 4 Batch 2</h3>
+            <p class="upcoming-topic">Keterampilan Konseling Dasar untuk Profesional Adiksi</p>
+            <dl class="upcoming-facts">
+              <div><dt>Jadwal</dt><dd>Senin–Sabtu, 11–16 Januari 2027<br>09.00 WIB – selesai</dd></div>
+              <div><dt>Metode</dt><dd>Online melalui Zoom Cloud Meetings</dd></div>
+              <div><dt>Investasi</dt><dd>Rp875.000 <span class="font-normal text-[#475569]">(modul pelatihan dan sertifikat)</span></dd></div>
+            </dl>
+            <p class="upcoming-contact">Pendaftaran: Glenn · 0811-185667 (WA Only)</p>
+            <a class="upcoming-cta" href="https://wa.me/62811185667?text=Halo%20Glenn%2C%20saya%20ingin%20informasi%20pendaftaran%20pelatihan%20UTC%204%20Batch%202." target="_blank" rel="noopener noreferrer">Daftar via WhatsApp</a>
+          </div>
+        </article>
+        <article class="upcoming-card">
+          <a class="upcoming-poster" href="assets/img/child-curriculum-utc34-februari-2027.jpeg" target="_blank" rel="noopener noreferrer" aria-label="Buka poster Child Curriculum ukuran penuh di tab baru">
+            <img src="assets/img/child-curriculum-utc34-februari-2027.jpeg" width="1600" height="1131" alt="Poster Child Curriculum, Senin–Jumat, 22–26 Februari 2027" loading="lazy" decoding="async" />
+            <span>Lihat poster lengkap ↗</span>
+          </a>
+          <div class="upcoming-info">
+            <p class="upcoming-kicker">Universal Treatment Curriculum 34</p>
+            <h3 class="font-heading upcoming-title">Child Curriculum</h3>
+            <p class="upcoming-topic">Teori Kelekatan (Attachment Theory) dan Prinsip-Prinsip Penanganan Anak dengan Gangguan Penggunaan Zat yang Mengalami Trauma dan Tekanan Psikologis</p>
+            <dl class="upcoming-facts">
+              <div><dt>Jadwal</dt><dd>Senin–Jumat, 22–26 Februari 2027<br>09.00 WIB – selesai</dd></div>
+              <div><dt>Metode</dt><dd>Online melalui Zoom Cloud Meetings</dd></div>
+              <div><dt>Investasi</dt><dd>Rp825.000 <span class="font-normal text-[#475569]">(modul pelatihan dan sertifikat)</span></dd></div>
+            </dl>
+            <p class="upcoming-contact">Pendaftaran: Glenn · 0811-185667 (WA Only)</p>
+            <a class="upcoming-cta" href="https://wa.me/62811185667?text=Halo%20Glenn%2C%20saya%20ingin%20informasi%20pendaftaran%20pelatihan%20Child%20Curriculum." target="_blank" rel="noopener noreferrer">Daftar via WhatsApp</a>
+          </div>
+        </article>
+      </div>
+      <p class="text-sm text-[#475569] mt-4">Ikuti <a href="https://www.instagram.com/parahita_training_provider/" target="_blank" rel="noopener noreferrer" class="font-semibold text-[#0F5C5E] underline">@parahita_training_provider</a> di Instagram.</p>
     </section>
 
     <!-- Dokumentasi pelatihan -->
