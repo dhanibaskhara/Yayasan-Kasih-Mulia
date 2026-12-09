@@ -17,6 +17,18 @@
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .about-intro {
+      display: grid;
+      align-items: center;
+      gap: clamp(1.5rem, 4vw, 3rem);
+    }
+    .about-sni { width: min(100%, 13.5rem); margin: 0; }
+    .about-sni img { display: block; width: 100%; height: auto; }
+    @media (min-width: 768px) {
+      .about-intro { grid-template-columns: minmax(0, 1fr) auto; }
+    }
+  </style>
   <link rel="icon" type="image/png" href="assets/img/favicon.png" />
 </head>
 <body>
@@ -24,15 +36,20 @@
 
   <main id="main-content">
     <section class="bg-[#EDF6F6] border-b border-[#D8E2E2] py-12 lg:py-16">
-      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-        <span class="text-xs font-bold uppercase tracking-wider text-[#0F5C5E]">Sejak 21 Oktober 1998</span>
-        <h1 class="font-heading font-bold text-3xl sm:text-4xl text-[#0A3D3F] mt-2 mb-4">
-          Tentang Yayasan Kasih Mulia – Kedhaton Parahita
-        </h1>
-        <p class="text-[#475569] text-base sm:text-lg max-w-3xl">
-          Pusat rehabilitasi Yayasan Kasih Mulia – Kedhaton Parahita memiliki komitmen untuk membantu individu yang mengalami Gangguan Penggunaan Zat (narkoba dan Jenis adiksi lainnya) dan perilaku adiksi lainnya untuk melakukan perubahan dengan pendekatan secara menyeluruh (Bio-Psycho-Social)
-        </p>
-        <p class="text-[#475569] text-base sm:text-lg max-w-3xl mt-4">Parahita Training Provider resmi ditunjuk oleh Colombo Plan Drug Advisory Programme sebagai Approved Training Provider.</p>
+      <div class="about-intro max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-[#0F5C5E]">Sejak 21 Oktober 1998</span>
+          <h1 class="font-heading font-bold text-3xl sm:text-4xl text-[#0A3D3F] mt-2 mb-4">
+            Tentang Yayasan Kasih Mulia – Kedhaton Parahita
+          </h1>
+          <p class="text-[#475569] text-base sm:text-lg max-w-3xl">
+            Pusat rehabilitasi Yayasan Kasih Mulia – Kedhaton Parahita memiliki komitmen untuk membantu individu yang mengalami Gangguan Penggunaan Zat (narkoba dan Jenis adiksi lainnya) dan perilaku adiksi lainnya untuk melakukan perubahan dengan pendekatan secara menyeluruh (Bio-Psycho-Social)
+          </p>
+          <p class="text-[#475569] text-base sm:text-lg max-w-3xl mt-4">Parahita Training Provider resmi ditunjuk oleh Colombo Plan Drug Advisory Programme sebagai Approved Training Provider.</p>
+        </div>
+        <figure class="about-sni">
+          <img src="assets/img/YKM-Persetujuan-Tanda-SNI-Tentang-Kami.jpg" width="1189" height="1670" alt="Surat Persetujuan Penggunaan Tanda SNI" decoding="async" />
+        </figure>
       </div>
     </section>
 
