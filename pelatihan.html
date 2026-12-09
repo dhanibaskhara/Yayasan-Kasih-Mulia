@@ -18,6 +18,14 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="css/style.css" />
   <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+  <style>
+    /* Documentation photographs: balanced frames, no cropping or stretching. */
+    #dokumentasi-pelatihan .training-photo-card{display:flex;flex-direction:column;min-width:0;margin:0}
+    #dokumentasi-pelatihan .training-photo-frame{width:100%;aspect-ratio:8/5;background:#EDF6F6;overflow:hidden}
+    #dokumentasi-pelatihan .training-photo-frame img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;background:transparent}
+    #dokumentasi-pelatihan figcaption{flex:1}
+    @media(max-width:767px){#dokumentasi-pelatihan .training-photo-frame{aspect-ratio:auto}#dokumentasi-pelatihan .training-photo-frame img{height:auto}}
+  </style>
 </head>
 <body>
   <div id="site-header"></div>
@@ -53,14 +61,18 @@
     </section>
 
     <!-- Dokumentasi pelatihan -->
-    <section class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-10">
-      <div class="grid md:grid-cols-2 gap-4">
-        <figure class="overflow-hidden rounded-2xl bg-[#EDF6F6]">
-          <img src="assets/img/pelatihan-rs-bhayangkara.jpg" width="1280" height="926" alt="Foto bersama di RS Bhayangkara Lemdiklat Polri" loading="lazy" decoding="async" class="w-full aspect-[4/3] object-contain" />
+    <section id="dokumentasi-pelatihan" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-10">
+      <div class="grid md:grid-cols-2 gap-5">
+        <figure class="training-photo-card overflow-hidden rounded-2xl bg-[#EDF6F6]">
+          <div class="training-photo-frame">
+            <img src="assets/img/pelatihan-rs-bhayangkara.jpg" width="1280" height="926" alt="Foto bersama di RS Bhayangkara Lemdiklat Polri" loading="lazy" decoding="async" />
+          </div>
           <figcaption class="px-3 py-2.5 text-xs text-[#475569]">Dokumentasi di RS Bhayangkara Lemdiklat Polri</figcaption>
         </figure>
-        <figure class="overflow-hidden rounded-2xl bg-[#EDF6F6]">
-          <img src="assets/img/pelatihan-icap.jpg" width="2048" height="1150" alt="Dokumentasi kegiatan ujian ICAP dan Recovery Support" loading="lazy" decoding="async" class="w-full aspect-[4/3] object-contain" />
+        <figure class="training-photo-card overflow-hidden rounded-2xl bg-[#EDF6F6]">
+          <div class="training-photo-frame">
+            <img src="assets/img/pelatihan-icap.jpg" width="2048" height="1150" alt="Dokumentasi kegiatan ujian ICAP dan Recovery Support" loading="lazy" decoding="async" />
+          </div>
           <figcaption class="px-3 py-2.5 text-xs text-[#475569]">Dokumentasi ujian ICAP dan Recovery Support</figcaption>
         </figure>
       </div>

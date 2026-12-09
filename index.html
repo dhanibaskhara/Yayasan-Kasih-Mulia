@@ -20,6 +20,10 @@
   <link rel="icon" type="image/png" href="assets/img/favicon.png" />
   <style>
     /* Homepage training announcement — scoped to this section. */
+    #pengumuman-pelatihan .training-event-poster{padding:clamp(.85rem,2.5vw,1.75rem);text-align:center}
+    #pengumuman-pelatihan .training-event-poster img{display:block;width:100%;max-width:680px;height:auto;margin:0 auto;border-radius:12px;object-fit:contain}
+    #pengumuman-pelatihan .training-event-poster a{display:block;width:fit-content;max-width:100%;margin:0 auto}
+    #pengumuman-pelatihan .training-event-poster a:focus-visible{outline:2px solid var(--ykm-green);outline-offset:4px;border-radius:12px}
     #pengumuman-pelatihan .training-event{background:#fff;border:1px solid var(--ykm-line);border-radius:24px;overflow:hidden;box-shadow:var(--ykm-shadow-soft)}
     #pengumuman-pelatihan .training-event-header{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem clamp(1.2rem,3vw,2.5rem);border-bottom:1px solid var(--ykm-line)}
     #pengumuman-pelatihan .training-event-label{font-family:'Plus Jakarta Sans',sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--ykm-green);margin:0;line-height:1.45}
@@ -288,8 +292,10 @@
             <img src="assets/img/parahita-training-provider.jpg" width="164" height="163" alt="Parahita Training Provider" loading="lazy" decoding="async" />
           </div>
         </header>
-        <div style="padding:clamp(1rem,2.5vw,2rem);text-align:center">
-          <img src="assets/img/utc-4-batch-2-januari-2027.jpeg" alt="Poster pelatihan UTC 4 Batch 2, 11–16 Januari 2027" width="1600" height="1131" loading="lazy" decoding="async" style="display:block;width:100%;max-width:960px;height:auto;margin:auto;border-radius:12px" />
+        <div class="training-event-poster">
+          <a href="assets/img/utc-4-batch-2-januari-2027.jpeg" target="_blank" rel="noopener" aria-label="Buka poster pelatihan ukuran penuh di tab baru">
+            <img src="assets/img/utc-4-batch-2-januari-2027.jpeg" alt="Poster pelatihan UTC 4 Batch 2, 11–16 Januari 2027" width="1600" height="1131" loading="lazy" decoding="async" />
+          </a>
         </div>
         <div class="training-event-body">
           <div class="training-event-intro">
