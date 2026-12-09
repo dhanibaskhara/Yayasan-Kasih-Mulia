@@ -572,13 +572,14 @@ button:disabled, input:disabled, select:disabled, textarea:disabled {
   display: grid;
   align-items: center;
   padding-block: clamp(1.65rem, 4vw, 3.5rem);
-  background: #183C33;
+  background: #183C33 url("../assets/img/kedhaton-parahita-blue-skies.webp") center 52% / cover no-repeat;
 }
-.home-hero-layout {
-  display: grid;
-  align-items: center;
-  width: 100%;
-  gap: clamp(1.5rem, 3vw, 2.75rem);
+.home-hero-layout { width: 100%; }
+.home-hero-copy {
+  width: min(100%, 37rem);
+  padding: clamp(.75rem, 2.7vw, 2rem);
+  border-radius: 16px;
+  background: rgba(10, 23, 44, .94);
 }
 .home-hero-identity {
   display: flex;
@@ -587,19 +588,22 @@ button:disabled, input:disabled, select:disabled, textarea:disabled {
   gap: .5rem;
   margin-bottom: 1.35rem;
 }
-.home-hero-photo {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: 16px;
-}
 @media (min-width: 1024px) {
   .page-home .home-hero {
     min-height: clamp(450px, 42.857vw, 820px);
   }
-  .home-hero-layout {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.06fr);
+}
+@media (max-width: 767px) {
+  .page-home .home-hero {
+    padding-top: clamp(10rem, 49vw, 13rem);
+    padding-bottom: 1rem;
+    background-position: 70% bottom;
+    background-size: auto 116%;
   }
+  .page-home .home-hero-layout { padding-inline: .75rem; }
+  .page-home .home-hero .home-hero-lead { line-height: 1.6; }
+  .page-home .home-hero-actions { margin-top: 1.2rem; }
+  .page-home .home-hero-note { margin-top: 1rem; }
 }
 .home-eyebrow { display:inline-flex; align-items:center; gap:.5rem; margin:0; padding:.55rem .7rem; border:1px solid rgba(39,114,100,.17); border-radius:999px; background:rgba(255,255,255,.72); color:var(--ykm-forest); font-size:.68rem; font-weight:800; letter-spacing:.06em; line-height:1.4; text-transform:uppercase; }
 .home-eyebrow-dot { width:8px; height:8px; border-radius:50%; background:var(--ykm-clay); box-shadow:0 0 0 4px rgba(185,103,73,.12); }
