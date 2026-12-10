@@ -617,9 +617,30 @@ button:disabled, input:disabled, select:disabled, textarea:disabled {
   line-height: 1.45;
 }
 @media (min-width: 1024px) {
-  .home-hero-photo { aspect-ratio: auto; height: clamp(23rem, 34vw, 33rem); }
+  .page-home .home-hero {
+    min-height: clamp(37rem, 46vw, 53rem);
+    align-items: end;
+  }
+  .home-hero-photo {
+    position: absolute;
+    inset: 0;
+    aspect-ratio: auto;
+  }
+  .home-hero-photo::after {
+    content: "";
+    position: absolute;
+    inset: 60% 0 0;
+    background: linear-gradient(to bottom, transparent, rgba(30, 24, 18, .24));
+    pointer-events: none;
+  }
   .home-hero-photo img { object-fit: cover; object-position: center 45%; }
-  .home-hero-layout { margin-top: -5rem; padding-top: 0; }
+  .home-hero-layout {
+    z-index: 1;
+    padding-top: 0;
+    padding-bottom: clamp(.85rem, 1.5vw, 1.25rem);
+    pointer-events: none;
+  }
+  .home-hero-copy { pointer-events: auto; }
 }
 @media (min-width: 1024px) and (prefers-reduced-motion: no-preference) {
   .home-hero-photo img { object-position: center var(--home-hero-pan, 45%); }
