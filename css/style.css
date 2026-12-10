@@ -574,7 +574,7 @@ button:disabled, input:disabled, select:disabled, textarea:disabled {
   background: #f6eee5;
 }
 .home-hero-photo {
-  aspect-ratio: 7 / 3;
+  aspect-ratio: 2 / 1;
   overflow: hidden;
 }
 .home-hero-photo img {
@@ -582,7 +582,6 @@ button:disabled, input:disabled, select:disabled, textarea:disabled {
   width: 100%;
   height: 100%;
   object-fit: contain;
-  filter: brightness(1.15);
 }
 .home-hero-layout {
   position: relative;
