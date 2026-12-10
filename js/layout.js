@@ -6,12 +6,12 @@
 
   const navItems = [
     { href: 'index.html', label: 'Beranda' },
+    { href: 'tentang.html', label: 'Tentang Kami' },
     { href: 'program.html', label: 'Program Rawatan' },
     { href: 'keluarga.html', label: 'Family Program' },
     { href: 'adiksi.html', label: 'Apa Itu Adiksi?' },
     { href: 'edukasi.html', label: 'Edukasi' },
     { href: 'pelatihan.html', label: 'Pelatihan' },
-    { href: 'tentang.html', label: 'Tentang Kami' },
     { href: 'galeri.html', label: 'Galeri' }
   ];
 
