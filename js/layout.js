@@ -11,7 +11,6 @@
     { href: 'adiksi.html', label: 'Apa Itu Adiksi?' },
     { href: 'edukasi.html', label: 'Edukasi' },
     { href: 'pelatihan.html', label: 'Pelatihan' },
-    { href: 'lowongan.html', label: 'Karir' },
     { href: 'tentang.html', label: 'Tentang Kami' },
     { href: 'galeri.html', label: 'Galeri' }
   ];
@@ -150,7 +149,6 @@
               '<a class="site-footer-link" href="keluarga.html">Dukungan Keluarga</a>',
               '<a class="site-footer-link" href="edukasi.html">Memahami Adiksi</a>',
               '<a class="site-footer-link" href="pelatihan.html">Pelatihan Konselor</a>',
-              '<a class="site-footer-link" href="lowongan.html">Karir</a>',
               '<a class="site-footer-link" href="galeri.html">Galeri Kegiatan</a>',
             '</div>',
             '<div>',
@@ -175,6 +173,7 @@
             '<div class="flex flex-wrap gap-x-5 gap-y-2 text-xs">',
               '<a class="text-teal-100 hover:text-white underline" href="konsultasi.html">Konsultasi &amp; Kontak</a>',
               '<a class="text-teal-100 hover:text-white underline" href="donasi.html">Dukung Pemulihan</a>',
+              '<a class="text-teal-100 hover:text-white underline" href="lowongan.html"' + activeAttribute('lowongan.html') + '>Karir</a>',
             '</div>',
           '</div>',
         '</div>',
