@@ -587,7 +587,7 @@ button:disabled, input:disabled, select:disabled, textarea:disabled {
   position: relative;
   width: min(100%, 80rem);
   margin-inline: auto;
-  padding: .9rem clamp(.85rem, 3vw, 2rem) 1.2rem;
+  padding: .75rem clamp(.85rem, 3vw, 2rem) .6rem;
 }
 .home-hero-copy {
   width: min(100%, 34rem);
@@ -619,7 +619,10 @@ button:disabled, input:disabled, select:disabled, textarea:disabled {
 @media (min-width: 1024px) {
   .home-hero-photo { aspect-ratio: auto; height: clamp(23rem, 34vw, 33rem); }
   .home-hero-photo img { object-fit: cover; object-position: center 45%; }
-  .home-hero-layout { margin-top: -4.5rem; padding-top: 0; }
+  .home-hero-layout { margin-top: -5rem; padding-top: 0; }
+}
+@media (min-width: 1024px) and (prefers-reduced-motion: no-preference) {
+  .home-hero-photo img { object-position: center var(--home-hero-pan, 45%); }
 }
 .home-eyebrow { display:inline-flex; align-items:center; gap:.5rem; margin:0; padding:.55rem .7rem; border:1px solid rgba(39,114,100,.17); border-radius:999px; background:rgba(255,255,255,.72); color:var(--ykm-forest); font-size:.68rem; font-weight:800; letter-spacing:.06em; line-height:1.4; text-transform:uppercase; }
 .home-eyebrow-dot { width:8px; height:8px; border-radius:50%; background:var(--ykm-clay); box-shadow:0 0 0 4px rgba(185,103,73,.12); }
@@ -639,7 +642,7 @@ button:disabled, input:disabled, select:disabled, textarea:disabled {
 .home-cta-secondary:hover { background:#fff; color:var(--ykm-forest-deep); transform:translateY(-2px); }
 .home-hero-note { display:flex; align-items:flex-start; gap:.65rem; max-width:550px; margin-top:.75rem; color:#342418; font-size:.8rem; line-height:1.55; }
 .home-note-mark { display:inline-grid; flex:0 0 21px; width:21px; height:21px; place-items:center; border-radius:50%; background:#DCEBE1; color:var(--ykm-forest); font-size:.72rem; font-weight:900; }
-.home-trust-band { position:relative; z-index:2; padding:1.4rem 0 1.6rem; border-bottom:1px solid var(--ykm-line); background:rgba(255,255,255,.85); }
+.home-trust-band { position:relative; z-index:2; padding:.8rem 0 1.6rem; border-bottom:1px solid var(--ykm-line); background:rgba(255,255,255,.85); }
 .home-trust-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1rem; }
 .home-trust-item { padding:1rem .85rem; }
 .home-trust-kicker { display:block; margin-bottom:.45rem; color:var(--ykm-clay-deep); font-size:.65rem; font-weight:850; letter-spacing:.11em; text-transform:uppercase; }

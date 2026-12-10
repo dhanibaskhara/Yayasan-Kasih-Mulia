@@ -273,30 +273,42 @@
   }
 
   function initHeroParallax() {
-    const hero = document.querySelector('.home-hero');
-    if (!hero) return;
-    const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const photo = document.querySelector('.home-hero-photo');
+    if (!photo) return;
+    const canAnimate = window.matchMedia('(min-width: 1024px) and (prefers-reduced-motion: no-preference)');
     let frameId = 0;
 
     function update() {
       frameId = 0;
-      if (motionPreference.matches) {
-        hero.style.removeProperty('--hero-offset');
+      if (!canAnimate.matches) {
+        photo.style.removeProperty('--home-hero-pan');
         return;
       }
-      const bounds = hero.getBoundingClientRect();
-      const offset = Math.min(Math.max(-bounds.top * 0.25, 0), bounds.height * 0.12);
-      hero.style.setProperty('--hero-offset', offset + 'px');
+      const bounds = photo.getBoundingClientRect();
+      if (bounds.bottom <= 0 || !bounds.height) return;
+      // Move within the existing cover crop so the image never exposes an edge.
+      const progress = Math.min(Math.max(window.scrollY / bounds.height, 0), 1);
+      photo.style.setProperty('--home-hero-pan', (45 - 16 * progress).toFixed(2) + '%');
     }
 
     function scheduleUpdate() {
       if (!frameId) frameId = window.requestAnimationFrame(update);
     }
 
-    window.addEventListener('scroll', scheduleUpdate, { passive: true });
-    window.addEventListener('resize', scheduleUpdate);
-    motionPreference.addEventListener('change', scheduleUpdate);
-    update();
+    function syncMotion() {
+      if (canAnimate.matches) {
+        window.addEventListener('scroll', scheduleUpdate, { passive: true });
+        window.addEventListener('resize', scheduleUpdate);
+      } else {
+        window.removeEventListener('scroll', scheduleUpdate);
+        window.removeEventListener('resize', scheduleUpdate);
+      }
+      scheduleUpdate();
+    }
+
+    if (canAnimate.addEventListener) canAnimate.addEventListener('change', syncMotion);
+    else canAnimate.addListener(syncMotion);
+    syncMotion();
   }
 
   document.addEventListener('DOMContentLoaded', function () {
